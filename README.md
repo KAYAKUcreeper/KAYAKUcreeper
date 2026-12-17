@@ -31,3 +31,5 @@
 ## SNS
 
 - GitHub [@KAYAKUcreeper](https://github.com/KAYAKUcreeper)
+- X [@KAYAKUcreeper](https://x.com/KAYAKUcreeper)
+- Zenn [@kayakucreeper](https://zenn.dev/kayakucreeper)
