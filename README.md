@@ -2,7 +2,7 @@
 
 こんにちは！ **Tech.C Venture（TCV）** の代表を務めています。
 
-## 🏢 所属
+## 🏢 Affiliations
 
 - Tech.C Venture（TCV）
 - じょぎ
