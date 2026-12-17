@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 KAYAKUcreeper
 
-<!--
-**KAYAKUcreeper/KAYAKUcreeper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+こんにちは！ **Tech.C Venture（TCV）** の代表を務めています。
 
-Here are some ideas to get you started:
+## 🏢 所属
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Tech.C Venture（TCV）
+- じょぎ
+
+## 🎮 好きなゲーム
+
+FPSが好きで、MinecraftやARKでのサバイバルも楽しんでいます。
+R.E.P.O.、スプラトゥーン、Monster Hunterもお気に入りです！
+
+---
+
+📂 [公開リポジトリを見る](https://github.com/KAYAKUcreeper?tab=repositories) · ⭐ [スターを付けたリポジトリを見る](https://github.com/KAYAKUcreeper?tab=stars)
