@@ -1,6 +1,6 @@
 # 👋 KAYAKUcreeper
 
-こんにちは！ **Tech.C Venture（TCV）** の代表を務めています。
+こんにちは！ **Tech.C Venture** の代表を務めています。
 
 ## 👤 Profile
 
@@ -10,7 +10,7 @@
 
 ## 🏢 Affiliations
 
-- Tech.C Venture（TCV）
+- Tech.C Venture 代表
 - じょぎ
 
 ## 💻 Skills
