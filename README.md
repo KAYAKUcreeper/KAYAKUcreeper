@@ -23,4 +23,7 @@
 
 ## Activity
 
-[GitHubの活動グラフを見る](https://github.com/KAYAKUcreeper#js-contribution-activity) · [公開リポジトリを見る](https://github.com/KAYAKUcreeper?tab=repositories) · [スターを付けたリポジトリを見る](https://github.com/KAYAKUcreeper?tab=stars)
+- KYUSEC に登壇
+- U-25 防衛 CTF に参加（2026-11-29）
+- ウエストフロリダ大学「Cybersecurity Fundamentals」の修了証を取得（2026-12）
+- 総務省統計局「社会人のためのデータサイエンス演習」を修了（2026-12-15）
