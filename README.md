@@ -18,6 +18,10 @@
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
+### OS
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
 ---
 
 📂 [公開リポジトリを見る](https://github.com/KAYAKUcreeper?tab=repositories) · ⭐ [スターを付けたリポジトリを見る](https://github.com/KAYAKUcreeper?tab=stars)
