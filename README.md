@@ -27,3 +27,7 @@
 - U-25 防衛 CTF に参加（2026-11-29）
 - ウエストフロリダ大学「Cybersecurity Fundamentals」の修了証を取得（2026-12）
 - 総務省統計局「社会人のためのデータサイエンス演習」を修了（2026-12-15）
+
+## SNS
+
+- GitHub [@KAYAKUcreeper](https://github.com/KAYAKUcreeper)
