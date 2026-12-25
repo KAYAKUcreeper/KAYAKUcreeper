@@ -6,7 +6,7 @@
 
 - 📍 From Fukuoka
 - 🎓 情報系専門学校 ホワイトハッカー専攻（2029年卒業予定）
-- 🛡️ セキュリティ＆インフラエンジニア
+- 🛡️ Cybersecurity Student
 
 ## Affiliations
 
